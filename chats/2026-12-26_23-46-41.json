@@ -1,0 +1,100 @@
+{
+  "title": "Tell me the current time in the city whe",
+  "updated": "2026-12-26 23:48:43",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Tell me the current time in the city where i live >"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "call_p8kv3t77",
+          "type": "function",
+          "function": {
+            "name": "get_user_city",
+            "arguments": "{}"
+          }
+        },
+        {
+          "id": "call_tgikp4rc",
+          "type": "function",
+          "function": {
+            "name": "get_current_time",
+            "arguments": "{}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "call_p8kv3t77",
+      "content": "Patiala"
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "call_tgikp4rc",
+      "content": "2026-12-26 23:46:34"
+    },
+    {
+      "role": "assistant",
+      "content": "The current time in your city is 26 December 2026, 23:46:34."
+    },
+    {
+      "role": "user",
+      "content": "what is the weather of Seattle city ?"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "call_u7j2graz",
+          "type": "function",
+          "function": {
+            "name": "get_city_weather",
+            "arguments": "{\"city\":\"Seattle\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "call_u7j2graz",
+      "content": "Seattle: \ud83c\udf26\ufe0f  +5\u00b0C"
+    },
+    {
+      "role": "assistant",
+      "content": "The current weather in Seattle is with a temperature of +5\u00b0C. It's currently rainy."
+    },
+    {
+      "role": "user",
+      "content": "How many days of maternity leaves is given to employees in our organization >"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "id": "call_6mdlo1tt",
+          "type": "function",
+          "function": {
+            "name": "search_knowledge_base",
+            "arguments": "{\"query\":\"maternity leave days organization\"}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "call_6mdlo1tt",
+      "content": "[leave_policy.txt #3]\nLeave Policy - Maternity and Paternity Leave\nMaternity leave is 26 weeks of paid leave. Paternity leave is 10 working days and must be taken within 3 months of the child's birth.\n\n[leave_policy.txt #0]\nLeave Policy - Casual Leave\nEvery employee at Zorvex Technologies gets 12 days of casual leave per year. Casual leave must be applied at least one day in advance and cannot be carried forward."
+    },
+    {
+      "role": "assistant",
+      "content": "The leave policy document indicates that employees are entitled to 26 weeks of paid maternity leave."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Explain me AWS under 20 words",
+  "updated": "2026-12-26 13:43:58",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Explain me AWS under 20 words"
+    },
+    {
+      "role": "assistant",
+      "content": "AWS (Amazon Web Services) offers a range of cloud services for computing, storage, databases, and more."
+    },
+    {
+      "role": "user",
+      "content": "major advantages of aws, tell me 5"
+    },
+    {
+      "role": "assistant",
+      "content": "1. Scalability\n2. Cost-effectiveness\n3. Global infrastructure\n4. Security features\n5. Wide range of services"
+    },
+    {
+      "role": "user",
+      "content": "what is aws"
+    },
+    {
+      "role": "assistant",
+      "content": "AWS is a cloud services platform provided by Amazon, offering various services for computing, databases, storage, and more."
+    }
+  ]
+}
